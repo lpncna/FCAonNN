@@ -1,5 +1,5 @@
 act,delta_O,delta_W,sv_fid_score,separated,min_hamming_N,mean_hamming_N,min_hamming_norm,mean_hamming_norm,min_angle_W_deg
-tanh,zero,median,0.97996,True,8,10.67,0.5,0.667,55.8
-relu,mean,mean,0.608272,True,6,10.33,0.375,0.646,58.5
-swish,mean,median,0.60578,True,6,10.67,0.375,0.667,67.4
-linear,zero,median,0.548967,True,8,10.67,0.5,0.667,71.9
+tanh,zero,mean,0.98427,True,8,10.5,0.5,0.656,51.4
+relu,mean,median,0.58467,True,8,10.67,0.5,0.667,53.0
+swish,median,median,0.687194,True,8,10.67,0.5,0.667,76.2
+linear,zero,median,0.645537,True,8,10.67,0.5,0.667,71.6

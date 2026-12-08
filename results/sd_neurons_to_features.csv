@@ -1,73 +1,73 @@
 target,rule (subgroup),WRAcc,support,confidence,jaccard
-age > 27.0,n15==True AND n1==False AND n9==True,0.1029,0.564,0.72,0.584
-age > 27.0,n1==False AND n9==True,0.1029,0.564,0.72,0.584
-bedtime_hour > 22.2,n14==False AND n3==True AND n4==False,0.0498,0.703,0.571,0.501
-bedtime_hour > 22.2,n3==True AND n4==False,0.0497,0.703,0.571,0.501
-screen_time_before_bed_min > 45.0,n0==False AND n11==True AND n12==True,0.0249,0.424,0.568,0.348
-screen_time_before_bed_min > 45.0,n11==True AND n12==True,0.0249,0.424,0.568,0.348
-screen_brightness_pct > 69.0,n0==False AND n4==True,0.0131,0.295,0.557,0.255
-screen_brightness_pct > 69.0,n4==True,0.0131,0.295,0.557,0.255
-caffeine_intake_mg > 55.0,n10==False AND n5==True AND n6==False,0.0212,0.731,0.533,0.461
-caffeine_intake_mg > 55.0,n10==False AND n15==True AND n6==False,0.0205,0.744,0.531,0.464
-caffeine_last_hour > 16.0,n0==False AND n11==True,0.0097,0.788,0.515,0.459
-caffeine_last_hour > 16.0,n0==False AND n11==True AND n15==True,0.0096,0.787,0.515,0.458
-physical_activity_min > 20.0,n12==True AND n15==True,0.0096,0.425,0.539,0.321
-physical_activity_min > 20.0,n12==True,0.0096,0.425,0.539,0.321
-room_temperature_f > 70.1,n10==False AND n15==True AND n1==False,0.0066,0.738,0.518,0.442
-room_temperature_f > 70.1,n10==False AND n1==False,0.0065,0.739,0.518,0.442
-ambient_noise_db > 34.9,n0==False AND n10==False,0.01,0.763,0.516,0.451
-ambient_noise_db > 34.9,n0==False AND n10==False AND n11==True,0.0099,0.76,0.516,0.45
-sleep_onset_latency_min > 30.7,n12==True AND n5==True AND n6==False,0.0379,0.423,0.592,0.371
-sleep_onset_latency_min > 30.7,n11==True AND n12==True AND n6==False,0.0379,0.423,0.592,0.371
-total_sleep_hours > 6.8,n2==False AND n9==False,0.1987,0.405,0.991,0.796
-total_sleep_hours > 6.8,n9==False,0.1987,0.405,0.991,0.796
-rem_sleep_pct > 17.0,n12==False AND n3==True AND n4==False,0.0208,0.56,0.538,0.397
-rem_sleep_pct > 17.0,n12==False AND n13==True AND n4==False,0.0208,0.561,0.538,0.397
-deep_sleep_pct > 17.5,n12==False AND n1==False AND n4==False,0.0123,0.561,0.53,0.386
-deep_sleep_pct > 17.5,n12==False AND n4==False,0.0123,0.561,0.53,0.386
-awakenings_count > 2.0,n2==False AND n5==True AND n6==False,0.013,0.679,0.673,0.522
-awakenings_count > 2.0,n5==True AND n6==False AND n8==True,0.0119,0.454,0.68,0.386
-sleep_efficiency_pct > 82.3,n1==False AND n6==True,0.0227,0.229,0.604,0.233
-sleep_efficiency_pct > 82.3,n6==True,0.0227,0.229,0.604,0.233
-next_day_fatigue_score > 4.5,n10==False AND n5==True AND n9==True,0.1226,0.557,0.72,0.612
-next_day_fatigue_score > 4.5,n5==True AND n6==False AND n9==True,0.1226,0.566,0.717,0.614
-gender == Male,n12==True AND n1==False AND n7==True,0.0109,0.393,0.501,0.294
-gender == Male,n10==False AND n12==True AND n1==False,0.0109,0.393,0.501,0.294
-gender == Female,n12==False AND n1==False,0.0096,0.575,0.5,0.373
-gender == Female,n12==False,0.0096,0.575,0.5,0.373
-gender == Non-Binary,n10==False AND n12==True AND n9==True,0.0023,0.295,0.051,0.046
-gender == Non-Binary,n12==True AND n7==True AND n9==True,0.0023,0.295,0.051,0.046
-chronotype == Early Bird,n14==False AND n3==True AND n4==False,0.0376,0.703,0.293,0.28
-chronotype == Early Bird,n1==False AND n3==True AND n4==False,0.0375,0.703,0.293,0.28
-chronotype == Intermediate,n12==False AND n15==True AND n4==False,0.0203,0.531,0.445,0.337
-chronotype == Intermediate,n15==True AND n4==False AND n8==True,0.0199,0.665,0.437,0.371
-chronotype == Night Owl,n10==False AND n4==True AND n9==True,0.0558,0.293,0.544,0.327
-chronotype == Night Owl,n4==True AND n7==True AND n9==True,0.0558,0.293,0.544,0.327
-occupation == Professional,n12==False AND n15==True AND n3==True,0.0073,0.538,0.364,0.283
-occupation == Professional,n10==False AND n12==False AND n3==True,0.0072,0.339,0.372,0.224
-occupation == Unemployed,n10==False AND n4==True,0.0041,0.295,0.111,0.091
-occupation == Unemployed,n4==True AND n7==True,0.0041,0.295,0.111,0.091
-occupation == Student,n12==True AND n1==False AND n2==False,0.0113,0.354,0.337,0.221
-occupation == Student,n12==True AND n2==False,0.0108,0.357,0.335,0.221
-occupation == Freelancer,n12==False AND n13==True AND n3==True,0.0074,0.568,0.161,0.147
-occupation == Freelancer,n12==False AND n14==False AND n3==True,0.0073,0.568,0.161,0.147
-occupation == Retired,n6==False,0.007,0.771,0.108,0.106
-occupation == Retired,n15==True AND n6==False,0.0068,0.77,0.108,0.106
-primary_app_category == Social Media,n12==True AND n1==False AND n2==False,0.0135,0.354,0.251,0.186
-primary_app_category == Social Media,n12==True AND n2==False AND n6==False,0.013,0.356,0.25,0.185
-primary_app_category == News,n1==False AND n5==True AND n9==True,0.0045,0.542,0.089,0.084
-primary_app_category == News,n11==True AND n5==True AND n9==True,0.0043,0.568,0.088,0.083
-primary_app_category == Short-Form Video,n11==True AND n6==False AND n9==False,0.0109,0.182,0.35,0.156
-primary_app_category == Short-Form Video,n0==False AND n6==False AND n9==False,0.0109,0.183,0.35,0.157
-primary_app_category == Streaming,n10==False AND n4==False AND n9==True,0.009,0.277,0.173,0.13
-primary_app_category == Streaming,n4==False AND n7==True AND n9==True,0.0082,0.296,0.168,0.129
-primary_app_category == Gaming,n0==False AND n12==True AND n2==True,0.0052,0.068,0.182,0.077
-primary_app_category == Gaming,n12==True AND n2==True,0.0052,0.068,0.182,0.077
-primary_app_category == Messaging,n12==True AND n15==True AND n2==False,0.0037,0.357,0.098,0.085
-primary_app_category == Messaging,n12==True AND n2==False,0.0037,0.357,0.098,0.085
-primary_app_category == E-Reading,n12==False AND n15==True AND n4==False,0.013,0.531,0.108,0.103
-primary_app_category == E-Reading,n12==False AND n15==True,0.0129,0.545,0.107,0.102
-blue_light_filter_on == False,n11==True AND n5==True AND n6==False,0.0077,0.742,0.665,0.547
-blue_light_filter_on == False,n0==False AND n5==True AND n6==False,0.0076,0.743,0.665,0.547
-blue_light_filter_on == True,n12==False AND n13==True AND n14==False,0.0061,0.569,0.356,0.285
-blue_light_filter_on == True,n12==False AND n13==True,0.006,0.57,0.355,0.284
+age > 27.0,n4==False,0.156,0.476,0.865,0.685
+age > 27.0,n0==False AND n4==False,0.1494,0.462,0.861,0.661
+bedtime_hour > 5.7,n0==False AND n3==False,0.0651,0.279,0.734,0.356
+bedtime_hour > 5.7,n3==False,0.0651,0.279,0.734,0.356
+screen_time_before_bed_min > 45.0,n0==False AND n13==False,0.019,0.282,0.577,0.259
+screen_time_before_bed_min > 45.0,n13==False,0.019,0.282,0.577,0.259
+screen_brightness_pct > 69.0,n0==False AND n3==False,0.012,0.279,0.556,0.243
+screen_brightness_pct > 69.0,n3==False,0.012,0.279,0.556,0.243
+caffeine_intake_mg > 55.0,n10==False AND n15==True AND n5==True,0.0194,0.763,0.529,0.468
+caffeine_intake_mg > 55.0,n0==False AND n15==True AND n5==True,0.0188,0.766,0.528,0.468
+caffeine_last_hour > 16.0,n15==True AND n4==False,0.0116,0.457,0.528,0.336
+caffeine_last_hour > 16.0,n15==True AND n5==True AND n6==False,0.0115,0.475,0.527,0.344
+physical_activity_min > 20.0,n10==False AND n2==False AND n5==True,0.0081,0.728,0.528,0.446
+physical_activity_min > 20.0,n15==True AND n2==False AND n5==True,0.0079,0.718,0.528,0.443
+room_temperature_f > 70.1,n12==False AND n15==True AND n6==True,0.0077,0.344,0.531,0.272
+room_temperature_f > 70.1,n15==True AND n6==True AND n8==True,0.0068,0.352,0.528,0.275
+ambient_noise_db > 34.9,n4==False,0.0087,0.476,0.521,0.339
+ambient_noise_db > 34.9,n4==False AND n6==True,0.0077,0.277,0.531,0.232
+sleep_onset_latency_min > 30.7,n0==False AND n10==False AND n6==False,0.0387,0.476,0.584,0.397
+sleep_onset_latency_min > 30.7,n10==False AND n1==False AND n6==False,0.0386,0.476,0.584,0.397
+total_sleep_hours > 6.8,n2==False AND n9==False,0.2011,0.409,0.991,0.806
+total_sleep_hours > 6.8,n9==False,0.2011,0.409,0.991,0.806
+rem_sleep_pct > 17.0,n12==False AND n3==True AND n6==True,0.0187,0.492,0.539,0.364
+rem_sleep_pct > 17.0,n3==True AND n6==True AND n8==True,0.0185,0.501,0.538,0.368
+deep_sleep_pct > 17.5,n12==False AND n4==True AND n6==True,0.0161,0.237,0.576,0.224
+deep_sleep_pct > 17.5,n4==True AND n6==True,0.0161,0.237,0.576,0.224
+awakenings_count > 2.0,n4==False,0.0163,0.476,0.688,0.408
+awakenings_count > 2.0,n0==False AND n4==False,0.0138,0.462,0.683,0.395
+sleep_efficiency_pct > 82.3,n12==False AND n4==True AND n6==True,0.0246,0.237,0.609,0.241
+sleep_efficiency_pct > 82.3,n4==True AND n6==True,0.0245,0.237,0.608,0.241
+next_day_fatigue_score > 4.5,n11==True AND n5==True AND n9==True,0.1228,0.572,0.715,0.616
+next_day_fatigue_score > 4.5,n5==True AND n7==True AND n9==True,0.1227,0.574,0.714,0.617
+gender == Male,n15==True AND n2==False,0.0106,0.791,0.487,0.438
+gender == Male,n15==True AND n1==False AND n2==False,0.0084,0.729,0.485,0.416
+gender == Female,n15==False AND n2==False,0.0056,0.159,0.518,0.148
+gender == Female,n15==False,0.0056,0.159,0.518,0.148
+gender == Non-Binary,n15==True AND n6==False AND n9==True,0.0022,0.285,0.051,0.046
+gender == Non-Binary,n6==False AND n9==True,0.0022,0.285,0.051,0.046
+chronotype == Early Bird,n2==False AND n3==True AND n8==True,0.0378,0.709,0.293,0.281
+chronotype == Early Bird,n3==True AND n8==True,0.0378,0.709,0.293,0.281
+chronotype == Intermediate,n13==True AND n14==False AND n3==True,0.0175,0.713,0.431,0.378
+chronotype == Intermediate,n14==False AND n3==True,0.0174,0.714,0.431,0.379
+chronotype == Night Owl,n0==False AND n3==False,0.0542,0.279,0.548,0.318
+chronotype == Night Owl,n3==False,0.0542,0.279,0.548,0.318
+occupation == Professional,n15==True AND n2==False AND n4==False,0.005,0.414,0.363,0.244
+occupation == Professional,n2==False AND n4==False,0.0042,0.433,0.36,0.248
+occupation == Unemployed,n0==False AND n8==False,0.0036,0.287,0.11,0.089
+occupation == Unemployed,n8==False,0.0036,0.287,0.11,0.089
+occupation == Student,n12==False AND n4==True AND n5==True,0.0046,0.244,0.324,0.168
+occupation == Student,n10==False AND n12==False AND n4==True,0.0044,0.244,0.323,0.168
+occupation == Freelancer,n13==True AND n5==False,0.0056,0.211,0.175,0.114
+occupation == Freelancer,n5==False,0.0056,0.211,0.175,0.114
+occupation == Retired,n11==True AND n1==False AND n5==True,0.0046,0.776,0.105,0.103
+occupation == Retired,n11==True AND n5==True AND n7==True,0.0045,0.777,0.105,0.103
+primary_app_category == Social Media,n4==True AND n5==True,0.0129,0.33,0.252,0.181
+primary_app_category == Social Media,n2==False AND n4==True AND n5==True,0.0128,0.324,0.253,0.18
+primary_app_category == News,n12==False AND n2==False AND n6==True,0.0072,0.494,0.095,0.089
+primary_app_category == News,n12==False AND n6==True,0.0072,0.494,0.095,0.089
+primary_app_category == Short-Form Video,n15==True AND n4==True,0.0184,0.383,0.338,0.238
+primary_app_category == Short-Form Video,n4==True AND n6==False,0.0181,0.286,0.353,0.213
+primary_app_category == Streaming,n14==False AND n2==False AND n6==True,0.0089,0.507,0.158,0.141
+primary_app_category == Streaming,n14==False AND n6==True,0.0089,0.507,0.158,0.141
+primary_app_category == Gaming,n0==False AND n12==True AND n4==False,0.0038,0.21,0.124,0.09
+primary_app_category == Gaming,n12==True AND n4==False,0.0038,0.21,0.124,0.09
+primary_app_category == Messaging,n15==False AND n2==False,0.0042,0.159,0.113,0.079
+primary_app_category == Messaging,n15==False,0.0042,0.159,0.113,0.079
+primary_app_category == E-Reading,n13==True AND n6==True AND n8==True,0.0125,0.501,0.108,0.102
+primary_app_category == E-Reading,n14==False AND n6==True AND n8==True,0.0125,0.502,0.108,0.102
+blue_light_filter_on == False,n11==True AND n5==True,0.006,0.778,0.663,0.562
+blue_light_filter_on == False,n10==False AND n11==True AND n5==True,0.006,0.772,0.663,0.559
+blue_light_filter_on == True,n2==False AND n5==False,0.0053,0.211,0.37,0.163
+blue_light_filter_on == True,n5==False,0.0053,0.211,0.37,0.163

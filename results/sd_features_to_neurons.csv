@@ -1,28 +1,49 @@
 target,rule (subgroup),WRAcc,support,confidence,jaccard
-n4_active,total_sleep_hours > 6.8==False,0.1042,0.5,0.503,0.463
-n4_active,next_day_fatigue_score > 4.5==True AND total_sleep_hours > 6.8==False,0.1041,0.373,0.574,0.472
-n4_active,chronotype == Early Bird==False AND total_sleep_hours > 6.8==False,0.1024,0.414,0.542,0.463
-n6_active,total_sleep_hours > 6.8==True,0.1091,0.5,0.448,0.443
-n6_active,next_day_fatigue_score > 4.5==False AND total_sleep_hours > 6.8==True,0.1076,0.373,0.518,0.472
-n6_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==True,0.1046,0.48,0.447,0.434
-n13_active,total_sleep_hours > 6.8==True,0.0992,0.5,0.916,0.603
-n13_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==True,0.0953,0.48,0.916,0.581
-n13_active,primary_app_category == News==False AND total_sleep_hours > 6.8==True,0.0918,0.465,0.915,0.562
-n3_active,total_sleep_hours > 6.8==True,0.0999,0.5,0.916,0.604
-n3_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==True,0.0959,0.48,0.916,0.581
-n3_active,primary_app_category == News==False AND total_sleep_hours > 6.8==True,0.0925,0.465,0.915,0.563
-n14_active,next_day_fatigue_score > 4.5==True AND total_sleep_hours > 6.8==False,0.0995,0.373,0.549,0.455
-n14_active,total_sleep_hours > 6.8==False,0.0987,0.5,0.479,0.442
-n14_active,chronotype == Early Bird==False AND total_sleep_hours > 6.8==False,0.0981,0.414,0.519,0.446
-n9_active,total_sleep_hours > 6.8==False,0.1987,0.5,0.993,0.829
-n9_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==False,0.1893,0.476,0.993,0.79
-n9_active,primary_app_category == E-Reading==False AND total_sleep_hours > 6.8==False,0.1814,0.456,0.993,0.757
-n11_active,total_sleep_hours > 6.8==False,0.1001,0.5,0.991,0.623
-n11_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==False,0.0953,0.476,0.991,0.594
-n11_active,primary_app_category == E-Reading==False AND total_sleep_hours > 6.8==False,0.0914,0.456,0.991,0.569
-n7_active,total_sleep_hours > 6.8==False,0.0997,0.5,0.992,0.622
-n7_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==False,0.0948,0.476,0.991,0.593
-n7_active,primary_app_category == E-Reading==False AND total_sleep_hours > 6.8==False,0.0912,0.456,0.992,0.569
-n5_active,total_sleep_hours > 6.8==False,0.0936,0.5,0.985,0.611
-n5_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==False,0.0889,0.476,0.984,0.582
-n5_active,primary_app_category == E-Reading==False AND total_sleep_hours > 6.8==False,0.0852,0.456,0.984,0.558
+n13_active,total_sleep_hours > 6.8==True,0.0997,0.5,0.917,0.604
+n13_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==True,0.0958,0.48,0.917,0.582
+n13_active,primary_app_category == News==False AND total_sleep_hours > 6.8==True,0.0922,0.465,0.916,0.563
+n14_active,next_day_fatigue_score > 4.5==True AND total_sleep_hours > 6.8==False,0.0999,0.373,0.55,0.456
+n14_active,total_sleep_hours > 6.8==False,0.0992,0.5,0.481,0.444
+n14_active,chronotype == Early Bird==False AND total_sleep_hours > 6.8==False,0.0984,0.414,0.52,0.447
+n9_active,total_sleep_hours > 6.8==False,0.2011,0.5,0.993,0.835
+n9_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==False,0.1915,0.476,0.993,0.796
+n9_active,primary_app_category == E-Reading==False AND total_sleep_hours > 6.8==False,0.1837,0.456,0.993,0.763
+n6_active,age > 27.0==True,0.1023,0.538,0.705,0.563
+n6_active,age > 27.0==True AND gender == Non-Binary==False,0.0989,0.514,0.707,0.546
+n6_active,age > 27.0==True AND primary_app_category == Gaming==False,0.0947,0.486,0.709,0.526
+n1_active,total_sleep_hours > 6.8==True,0.0987,0.5,0.403,0.4
+n1_active,next_day_fatigue_score > 4.5==False AND total_sleep_hours > 6.8==True,0.0961,0.373,0.463,0.426
+n1_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==True,0.0944,0.48,0.402,0.392
+n12_active,total_sleep_hours > 6.8==False,0.1062,0.5,0.508,0.469
+n12_active,next_day_fatigue_score > 4.5==True AND total_sleep_hours > 6.8==False,0.1045,0.373,0.576,0.473
+n12_active,chronotype == Early Bird==False AND total_sleep_hours > 6.8==False,0.1042,0.414,0.548,0.469
+n3_active,total_sleep_hours > 6.8==True,0.102,0.5,0.925,0.61
+n3_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==True,0.0981,0.48,0.926,0.587
+n3_active,primary_app_category == News==False AND total_sleep_hours > 6.8==True,0.0946,0.465,0.925,0.569
+n8_active,total_sleep_hours > 6.8==True,0.102,0.5,0.917,0.608
+n8_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==True,0.098,0.48,0.917,0.585
+n8_active,primary_app_category == News==False AND total_sleep_hours > 6.8==True,0.0945,0.465,0.916,0.567
+n10_active,total_sleep_hours > 6.8==True,0.1013,0.5,0.413,0.41
+n10_active,next_day_fatigue_score > 4.5==False AND total_sleep_hours > 6.8==True,0.0976,0.373,0.473,0.432
+n10_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==True,0.0971,0.48,0.413,0.402
+n11_active,total_sleep_hours > 6.8==False,0.0989,0.5,0.992,0.621
+n11_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==False,0.094,0.476,0.991,0.592
+n11_active,primary_app_category == E-Reading==False AND total_sleep_hours > 6.8==False,0.0905,0.456,0.992,0.568
+n0_active,total_sleep_hours > 6.8==True,0.0989,0.5,0.403,0.4
+n0_active,next_day_fatigue_score > 4.5==False AND total_sleep_hours > 6.8==True,0.0964,0.373,0.464,0.427
+n0_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==True,0.0948,0.48,0.403,0.393
+n5_active,total_sleep_hours > 6.8==False,0.1015,0.5,0.992,0.625
+n5_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==False,0.0965,0.476,0.992,0.596
+n5_active,primary_app_category == E-Reading==False AND total_sleep_hours > 6.8==False,0.0926,0.456,0.992,0.571
+n7_active,total_sleep_hours > 6.8==False,0.0989,0.5,0.993,0.622
+n7_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==False,0.0941,0.476,0.993,0.592
+n7_active,primary_app_category == E-Reading==False AND total_sleep_hours > 6.8==False,0.0904,0.456,0.993,0.568
+n2_active,bedtime_hour > 5.7==True AND next_day_fatigue_score > 4.5==True AND total_sleep_hours > 6.8==False,0.03,0.23,0.18,0.174
+n2_active,chronotype == Early Bird==False AND next_day_fatigue_score > 4.5==True AND total_sleep_hours > 6.8==False,0.0299,0.312,0.146,0.144
+n2_active,bedtime_hour > 5.7==True AND chronotype == Early Bird==False AND total_sleep_hours > 6.8==False,0.029,0.304,0.145,0.143
+n4_active,total_sleep_hours > 6.8==True,0.1948,0.5,0.913,0.805
+n4_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==True,0.1874,0.48,0.914,0.777
+n4_active,primary_app_category == E-Reading==False AND total_sleep_hours > 6.8==True,0.1841,0.461,0.923,0.761
+n15_active,total_sleep_hours > 6.8==False,0.0707,0.5,0.982,0.578
+n15_active,gender == Non-Binary==False AND total_sleep_hours > 6.8==False,0.0671,0.476,0.981,0.55
+n15_active,primary_app_category == News==False AND total_sleep_hours > 6.8==False,0.0647,0.455,0.983,0.527
